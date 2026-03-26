@@ -1,0 +1,161 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Type check / lint caches
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# IDE / Editors
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+log/
+wandb/
+tensorboard/
+runs/*/logs/
+
+# =========================
+# ML / Training Artifacts
+# =========================
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.joblib
+*.pkl
+*.pickle
+*.npz
+
+# Experiment outputs
+runs/
+outputs/
+artifacts/
+results/
+predictions/
+submissions/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# =========================
+# Data
+# =========================
+data/
+datasets/
+cache/
+.cache/
+
+# Keep config/data structure files if needed
+!data/.gitkeep
+!datasets/.gitkeep
+!runs/.gitkeep
+
+# =========================
+# Images / plots / reports generated during training
+# =========================
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# But keep repo assets if you create them intentionally
+!assets/
+!docs/
+!README.md
+
+# =========================
+# Local config / secrets
+# =========================
+.env
+.env.*
+*.env
+secrets.yaml
+secrets.yml
+credentials.json
+service_account.json
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo

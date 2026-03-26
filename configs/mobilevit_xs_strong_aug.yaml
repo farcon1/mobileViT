@@ -1,0 +1,38 @@
+experiment_name: mobilevit_cifar100
+run_name: mobilevit_xs_strong_aug
+
+seed: 42
+dataset: cifar100
+data_dir: ./data
+output_dir: ./runs
+mlflow_tracking_uri: ./mlruns
+
+model_name: mobilevit_xs.cvnets_in1k
+pretrained: true
+num_classes: 100
+image_size: 256
+
+batch_size: 96
+eval_batch_size: 192
+num_workers: 4
+
+epochs: 35
+lr: 0.00025
+min_lr: 0.00001
+weight_decay: 0.05
+optimizer: adamw
+scheduler: cosine
+warmup_epochs: 3
+
+label_smoothing: 0.1
+mixup_alpha: 0.2
+cutmix_alpha: 0.0
+random_erase_prob: 0.25
+auto_augment: randaugment
+drop_path_rate: 0.05
+
+amp: true
+channels_last: true
+grad_clip_norm: 1.0
+save_every: 5
+device: auto
